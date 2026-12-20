@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0009-palindrome-number) |
+| [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 | [1390-four-divisors](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1390-four-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0119-pascals-triangle-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 | [0867-transpose-matrix](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0867-transpose-matrix) |
 | [1390-four-divisors](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1390-four-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 ## Matrix
 |  |
 | ------- |
@@ -47,8 +50,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
