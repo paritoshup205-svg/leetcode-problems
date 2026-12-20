@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0119-pascals-triangle-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0283-move-zeroes) |
 | [0867-transpose-matrix](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0867-transpose-matrix) |
 | [1390-four-divisors](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1390-four-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -66,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 | [3731-find-missing-elements](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/3731-find-missing-elements) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
