@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0867-transpose-matrix) |
 | [1390-four-divisors](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1390-four-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3731-find-missing-elements](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/3731-find-missing-elements) |
 ## Number Theory
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
+| [3731-find-missing-elements](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/3731-find-missing-elements) |
 ## Matrix
 |  |
 | ------- |
@@ -63,4 +65,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
+| [3731-find-missing-elements](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/3731-find-missing-elements) |
 <!---LeetCode Topics End-->
