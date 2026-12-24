@@ -10,6 +10,8 @@ class Solution {
             } else {
                count =0;
              }
-        }return maxOne;
+        }
+        if(maxOne<count){return count;}
+        else return maxOne;
     }
 }
