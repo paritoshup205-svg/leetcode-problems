@@ -6,9 +6,8 @@ class Solution {
         for(int i=0;i<n;i++){
             if(nums[i]==1){
                 count++;
-                maxOne = Math.max(maxOne, count);
             } else {
-               count =0;
+               maxOne = Math.max(maxOne, count);count =0;
              }
         }
         if(maxOne<count){return count;}
