@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
+| [0507-perfect-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0507-perfect-number) |
 | [1390-four-divisors](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1390-four-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/2520-count-the-digits-that-divide-a-number) |
