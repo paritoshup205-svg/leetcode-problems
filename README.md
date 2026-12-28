@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0507-perfect-number) |
 | [1390-four-divisors](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1390-four-divisors) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0119-pascals-triangle-ii) |
 | [0189-rotate-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0283-move-zeroes) |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
@@ -81,4 +84,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0283-move-zeroes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
