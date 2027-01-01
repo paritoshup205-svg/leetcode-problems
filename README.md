@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0119-pascals-triangle-ii) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0035-search-insert-position) |
 | [0240-search-a-2d-matrix-ii](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/paritoshup205-svg/leetcode-problems/tree/master/0704-binary-search) |
