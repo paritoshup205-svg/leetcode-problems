@@ -11,7 +11,7 @@ class Solution {
             else if((long)mid*mid<=x){
                 root = mid;
                 lo = mid+1;
-            } else hi = mid-1
+            } else hi = mid-1;
         }
         return root;
     }
