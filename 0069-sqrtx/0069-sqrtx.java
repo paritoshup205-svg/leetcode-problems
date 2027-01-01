@@ -8,13 +8,10 @@ class Solution {
                 root = mid;
                 break;
             }
-            else if((long)mid*mid>=x){
-                root = mid-1;
-                hi = mid-1;
-            } else{
+            else if((long)mid*mid<=x){
                 root = mid;
-                 lo = mid+1;
-            }
+                lo = mid+1;
+            } else hi = mid-1
         }
         return root;
     }
